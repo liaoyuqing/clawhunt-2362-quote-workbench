@@ -1,0 +1,85 @@
+﻿
+ RUN  v3.2.7 <repo>
+
+ ✓ src/lib/selection.test.ts > AC1 入选数量判据 > 少于 3 条不可提交 6ms
+ ✓ src/lib/selection.test.ts > AC1 入选数量判据 > 3–5 条可提交 1ms
+ ✓ src/lib/selection.test.ts > AC1 入选数量判据 > 多于 5 条不可提交 0ms
+ ✓ src/lib/selection.test.ts > AC1 入选数量判据 > 边界值正好是 3 与 5 2ms
+ ✓ src/lib/selection.test.ts > AC1 入选数量判据 > 非整数或异常计数一律不可提交 0ms
+ ✓ src/lib/selection.test.ts > 勾选状态机 > 勾选与取消勾选 1ms
+ ✓ src/lib/selection.test.ts > 勾选状态机 > 第 6 条被上限拒绝，已有选择保持不变 2ms
+ ✓ src/lib/selection.test.ts > 勾选状态机 > 已满 5 条时仍可取消 1ms
+ ✓ src/lib/selection.test.ts > 敏感标记 > pending 与 remove 都不可选 0ms
+ ✓ src/lib/selection.test.ts > 敏感标记 > 提交前剔除混入的不可选 id 1ms
+ ✓ src/lib/selection.test.ts > 人工修改 > 文字不同则标记 modified 0ms
+ ✓ src/lib/selection.test.ts > 人工修改 > 只去首尾空白不算人工修改 0ms
+ ✓ src/lib/selection.test.ts > 人工修改 > 空输入回退原句 0ms
+ ✓ src/lib/selection.test.ts > 数量提示 > 不足、超出、达标三种提示 0ms
+ ✓ src/lib/rangePlayer.test.ts > AC4 只播放金句区间 > 播放起点精确落在 startMs 13ms
+ ✓ src/lib/rangePlayer.test.ts > AC4 只播放金句区间 > 区间内推进播放头 2ms
+ ✓ src/lib/rangePlayer.test.ts > AC4 只播放金句区间 > 越过 endMs 立即暂停并把位置夹到终点 1ms
+ ✓ src/lib/rangePlayer.test.ts > AC4 只播放金句区间 > 连续推进也不会让最大位置越过 endMs 3ms
+ ✓ src/lib/rangePlayer.test.ts > AC4 只播放金句区间 > 音频被外部回退到 startMs 之前时夹回起点 1ms
+ ✓ src/lib/rangePlayer.test.ts > AC4 只播放金句区间 > 切换另一条金句时重新定位到新的 startMs 1ms
+ ✓ src/lib/rangePlayer.test.ts > AC4 只播放金句区间 > 再次播放同一句视为停止 1ms
+ ✓ src/lib/rangePlayer.test.ts > AC4 只播放金句区间 > 非法区间直接拒绝 2ms
+ ✓ src/lib/rangePlayer.test.ts > AC4 只播放金句区间 > 事件流记录起点与终点位置 1ms
+ ✓ src/api/mockApi.test.ts > 接口桩：候选与上下文 > 返回 8 条候选，其中 2 条被敏感标记 22ms
+ ✓ src/api/mockApi.test.ts > 接口桩：候选与上下文 > 未知项目抛 PROJECT_NOT_FOUND 3ms
+ ✓ src/api/mockApi.test.ts > 接口桩：候选与上下文 > 上下文默认前后各 2 段 8ms
+ ✓ src/api/mockApi.test.ts > 接口桩：候选与上下文 > 列表首条只有 1 段前置上下文时如实返回 13ms
+ ✓ src/api/mockApi.test.ts > 接口桩：提交与审核 > 少于 3 条提交被拒绝 1ms
+ ✓ src/api/mockApi.test.ts > 接口桩：提交与审核 > 3 条提交返回提交编号并入库 8ms
+ ✓ src/api/mockApi.test.ts > 接口桩：提交与审核 > 审核通过后再次拉取即为 approved 4ms
+ ✓ src/api/mockApi.test.ts > 提交载荷构造 > 带人工修改的条目 edited=true 17ms
+ ✓ src/lib/quoteArchive.test.ts > 批量渲染打包 > 三条金句生成三个 PNG 与一份 manifest 89ms
+ ✓ src/lib/quoteArchive.test.ts > 批量渲染打包 > 空列表拒绝打包 5ms
+ ✓ src/lib/quoteArchive.test.ts > 文件名卫生 > 去掉路径分隔符与空白 1ms
+ ✓ src/lib/quoteArchive.test.ts > 文件名卫生 > 序号补零并带说话人 1ms
+ ✓ src/lib/quoteArchive.test.ts > 文件名卫生 > 归档名带项目与时间戳 1ms
+ ✓ src/lib/quoteArchive.test.ts > 文件名卫生 > selection 转归档条目保留说话人 2ms
+ ✓ src/components/SubmitBar.test.tsx > AC1 提交按钮：3–5 条才可用 > 已选 0 条时可用性为 false 65ms
+ ✓ src/components/SubmitBar.test.tsx > AC1 提交按钮：3–5 条才可用 > 已选 2 条时可用性为 false 8ms
+ ✓ src/components/SubmitBar.test.tsx > AC1 提交按钮：3–5 条才可用 > 已选 3 条时可用性为 true 7ms
+ ✓ src/components/SubmitBar.test.tsx > AC1 提交按钮：3–5 条才可用 > 已选 4 条时可用性为 true 5ms
+ ✓ src/components/SubmitBar.test.tsx > AC1 提交按钮：3–5 条才可用 > 已选 5 条时可用性为 true 6ms
+ ✓ src/components/SubmitBar.test.tsx > AC1 提交按钮：3–5 条才可用 > 已选 6 条时可用性为 false 5ms
+ ✓ src/components/SubmitBar.test.tsx > AC1 提交按钮：3–5 条才可用 > 已选 7 条时可用性为 false 5ms
+ ✓ src/components/SubmitBar.test.tsx > AC1 提交按钮：3–5 条才可用 > 多于 5 条时给出超出上限提示 6ms
+ ✓ src/App.test.tsx > 页面路由 > 解析 /workbench/ip/projects/{id}/quotes 3ms
+ ✓ src/App.test.tsx > 页面路由 > 其他路径返回 null 1ms
+ ✓ src/components/SubmitBar.test.tsx > AC1 提交按钮：3–5 条才可用 > 满 3 条才触发提交回调 288ms
+ ✓ src/pages/QuoteWorkbenchPage.selection.test.tsx > AC1 提交按钮可用性（页面） > 初始未选择时提交按钮不可用，提示还需再选 3 条 795ms
+ ✓ src/pages/QuoteWorkbenchPage.sensitive.test.tsx > AC2 敏感标记候选置灰且不可勾选 > pending 候选整卡置灰、复选框禁用、标记不可入选 765ms
+ ✓ src/pages/QuoteWorkbenchPage.preview.test.tsx > AC3 草稿水印与审核后批量下载 > 未审核时预览带草稿水印，且没有批量下载按钮 848ms
+ ✓ src/pages/QuoteWorkbenchPage.sensitive.test.tsx > AC2 敏感标记候选置灰且不可勾选 > 点击 pending 候选的复选框不会入选 252ms
+ ✓ src/pages/QuoteWorkbenchPage.editSubmit.test.tsx > 看上下文：展开前后各 2 段 > 中间句展开 5 段并高亮金句所在段 1018ms
+ ✓ src/pages/QuoteWorkbenchPage.audio.test.tsx > AC4 听原声只播放该金句起止区间 > 点击后从 start_ms 开始，播放头显示在区间起点 1021ms
+ ✓ src/pages/QuoteWorkbenchPage.sensitive.test.tsx > AC2 敏感标记候选置灰且不可勾选 > remove 候选同样置灰且不可勾选 155ms
+ ✓ src/pages/QuoteWorkbenchPage.selection.test.tsx > AC1 提交按钮可用性（页面） > 选到 2 条仍不可用，第 3 条后变为可用 440ms
+ ✓ src/pages/QuoteWorkbenchPage.editSubmit.test.tsx > 看上下文：展开前后各 2 段 > 首条金句只有 1 段前置上下文时如实显示 217ms
+ ✓ src/pages/QuoteWorkbenchPage.audio.test.tsx > AC4 听原声只播放该金句起止区间 > 区间中段仍处于播放状态 272ms
+ ✓ src/pages/QuoteWorkbenchPage.preview.test.tsx > AC3 草稿水印与审核后批量下载 > 审核通过后水印消失并出现批量下载按钮 607ms
+ ✓ src/pages/QuoteWorkbenchPage.editSubmit.test.tsx > 看上下文：展开前后各 2 段 > 再次点击收起上下文 237ms
+ ✓ src/pages/QuoteWorkbenchPage.audio.test.tsx > AC4 听原声只播放该金句起止区间 > 越过 end_ms 后自动停止并夹到终点 169ms
+ ✓ src/pages/QuoteWorkbenchPage.sensitive.test.tsx > AC2 敏感标记候选置灰且不可勾选 > 敏感候选置灰不影响正常候选勾选 305ms
+ ✓ src/pages/QuoteWorkbenchPage.sensitive.test.tsx > AC2 敏感标记候选置灰且不可勾选 > 候选列表统计区分可入选与敏感数量 119ms
+ ✓ src/pages/QuoteWorkbenchPage.editSubmit.test.tsx > 人工修改：标注与提示 > 未入选的金句不能修改文字 96ms
+ ✓ src/pages/QuoteWorkbenchPage.audio.test.tsx > AC4 听原声只播放该金句起止区间 > 播放另一条金句时切换到对应区间 181ms
+ ✓ src/pages/QuoteWorkbenchPage.selection.test.tsx > AC1 提交按钮可用性（页面） > 4 条与 5 条都保持可用 535ms
+ ✓ src/pages/QuoteWorkbenchPage.preview.test.tsx > AC3 草稿水印与审核后批量下载 > 审核通过但入选不足 3 条时批量下载按钮禁用 407ms
+ ✓ src/pages/QuoteWorkbenchPage.audio.test.tsx > AC4 听原声只播放该金句起止区间 > 再次点击同一句即停止播放 231ms
+ ✓ src/pages/QuoteWorkbenchPage.audio.test.tsx > AC4 听原声只播放该金句起止区间 > 事件流记录本次播放的起止毫秒数 261ms
+ ✓ src/pages/QuoteWorkbenchPage.preview.test.tsx > AC3 草稿水印与审核后批量下载 > 预览跟随最近勾选的金句，并实时切换 4 个模板 605ms
+ ✓ src/pages/QuoteWorkbenchPage.selection.test.tsx > AC1 提交按钮可用性（页面） > 已满 5 条时第 6 条被拒绝，仍保持 5 条且按钮可用 654ms
+ ✓ src/pages/QuoteWorkbenchPage.editSubmit.test.tsx > 人工修改：标注与提示 > 保存修改后标注「人工修改」并提示须与原意一致 941ms
+ ✓ src/pages/QuoteWorkbenchPage.selection.test.tsx > AC1 提交按钮可用性（页面） > 取消一条后降到 4 条仍可用，再降到 2 条重新不可用 501ms
+ ✓ src/pages/QuoteWorkbenchPage.editSubmit.test.tsx > 人工修改：标注与提示 > 还原原文会移除人工修改标记 801ms
+ ✓ src/pages/QuoteWorkbenchPage.editSubmit.test.tsx > 提交入选 > 3 条入选提交成功后展示提交编号与条数 470ms
+ ✓ src/pages/QuoteWorkbenchPage.editSubmit.test.tsx > 提交入选 > 提交载荷带人工修改后的文字 1072ms
+
+ Test Files  11 passed (11)
+      Tests  76 passed (76)
+   Start at  10:09:28
+   Duration  47.51s (transform 18.95s, setup 11.35s, collect 201.72s, tests 14.64s, environment 26.05s, prepare 4.92s)
+

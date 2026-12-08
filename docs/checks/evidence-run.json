@@ -1,0 +1,73 @@
+{
+  "baseUrl": "vite preview (local)",
+  "route": "/workbench/ip/projects/prj-2026-001/quotes",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "deviceScaleFactor": 2,
+  "chromium": "chromium-1255",
+  "startedAt": "2026-12-08T02:06:08.895Z",
+  "checks": {
+    "ac2": {
+      "pendingCheckboxDisabled": true,
+      "removeCheckboxDisabled": true,
+      "pendingCardClass": "candidate  candidate--muted ",
+      "pendingTagText": "敏感待复核 · 不可入选",
+      "selectionCountAfterRender": "已选 0 / 5"
+    },
+    "ac4": {
+      "audioTimeBeforePlayMs": 0,
+      "audioTimeAfterPlayMs": 72000,
+      "playbackRangeText": "01:12.0 – 01:29.0（17,000 ms）",
+      "statusAfterPlay": "播放中",
+      "progressionSamples": [
+        {
+          "audioMs": 72663,
+          "positionText": "72,617 ms"
+        },
+        {
+          "audioMs": 73298,
+          "positionText": "73,274 ms"
+        },
+        {
+          "audioMs": 73934,
+          "positionText": "73,939 ms"
+        },
+        {
+          "audioMs": 74586,
+          "positionText": "74,544 ms"
+        }
+      ],
+      "switchAudioTimeMs": 220491,
+      "switchRangeText": "03:40.0 – 04:02.0（22,000 ms）",
+      "statusAfterSecondClick": "空闲",
+      "maxPositionText": "222,482 ms"
+    },
+    "ac1": {
+      "submitEnabledWithThreePicked": true,
+      "submitBarDataCanSubmit": "true",
+      "selectionCountText": "已选 3 / 5",
+      "hintText": "已满足入选数量（当前 3 条，允许 3–5 条）"
+    },
+    "ac3": {
+      "watermarkCellsBefore": 12,
+      "batchButtonBeforeApprove": 0,
+      "reviewTagBefore": "待审核",
+      "watermarkAfterApprove": 0,
+      "reviewTagAfter": "审核已通过",
+      "batchButtonEnabledAfterApprove": true
+    }
+  },
+  "screenshots": [
+    "docs/screenshots/01-workbench-overview.png",
+    "docs/screenshots/02-ac2-sensitive-muted.png",
+    "docs/screenshots/03-ac3-draft-watermark.png",
+    "docs/screenshots/04-ac4-audio-range-playing.png",
+    "docs/screenshots/05-ac4-audio-switch.png",
+    "docs/screenshots/06-ac1-selection-ready.png",
+    "docs/screenshots/07-ac3-approved-batch-download.png"
+  ],
+  "recording": "docs/recordings/ac4-audio-range-recording.mp4",
+  "finishedAt": "2026-12-08T02:06:27.441Z"
+}
